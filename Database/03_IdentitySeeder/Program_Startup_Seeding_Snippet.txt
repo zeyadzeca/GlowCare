@@ -1,0 +1,6 @@
+// Inside the existing Development-only block, after Database.MigrateAsync():
+await SeedData.InitializeAsync(app.Services);
+await GlowCare.API.Data.Seeders.DemoAccountSeeder.InitializeAsync(app.Services);
+
+// Remove the old SellerAccountSeeder call:
+// await GlowCare.API.Data.Seeders.SellerAccountSeeder.InitializeAsync(app.Services);
